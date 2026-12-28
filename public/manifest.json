@@ -1,0 +1,73 @@
+{
+  "name": "MagazynDuo — Dwa Magazyny",
+  "short_name": "MagazynDuo",
+  "description": "Inteligentne zarządzanie magazynem ogólnym i sprzedażowym z kodami QR, sugestiami paczek i wyszukiwaniem po zdjęciu.",
+  "lang": "pl-PL",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Znajdź przedmiot",
+      "short_name": "Szukaj",
+      "url": "/znajdz",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Dodaj przedmiot",
+      "short_name": "Dodaj",
+      "url": "/dodaj",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Skanuj kod QR",
+      "short_name": "Skanuj QR",
+      "url": "/skanuj",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

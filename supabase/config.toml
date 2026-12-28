@@ -1,0 +1,25 @@
+# Konfiguracja lokalnego CLI Supabase (opcjonalnie)
+project_id = "magazyn-duo"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/**", "https://*.vercel.app/**", "https://*.netlify.app/**"]
+
+[functions.embed-image]
+verify_jwt = true
+
+[functions.invite-user]
+verify_jwt = true
+
+[functions.reindex-embeddings]
+verify_jwt = true
