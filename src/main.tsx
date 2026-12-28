@@ -64,7 +64,8 @@ const ProtectedApp: React.FC = () => {
 // Rejestracja Service Workera (PWA + iPhone offline shell)
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {
+    const base = import.meta.env.BASE_URL || '/Sonialichwala-org/';
+    navigator.serviceWorker.register(`${base}sw.js`, { scope: base }).catch(() => {
       // Nie blokuj aplikacji w przypadku błędu rejestracji SW
     });
   });
@@ -72,7 +73,7 @@ if ('serviceWorker' in navigator && import.meta.env.PROD) {
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/Sonialichwala-org">
       <AuthProvider>
         <Routes>
           <Route path="/login" element={<LoginPage />} />
