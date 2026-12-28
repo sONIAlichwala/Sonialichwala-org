@@ -10,7 +10,7 @@ const categories: Category[] = [
 const boxes: Box[] = [
   { id: 'b1', warehouse_id: 'w1', box_number: 1001, qr_token: 't1', name: 'Kable krótkie', description: null, status: 'open', location_id: null, max_items: null, width_cm: null, height_cm: null, depth_cm: null, photo_path: null, created_by: null, created_at: '', updated_at: '' },
   { id: 'b2', warehouse_id: 'w1', box_number: 1005, qr_token: 't2', name: 'Kable długie', description: null, status: 'open', location_id: null, max_items: null, width_cm: null, height_cm: null, depth_cm: null, photo_path: null, created_by: null, created_at: '', updated_at: '' },
-  { id: 'b3', warehouse_id: 'w1', box_number: 1009, qr_token: 't3', name: 'Archiwum', description: null, status: 'archived', location_id: null, max_items: null, width_cm: null, height_cm: null, depth_cm: null, photo_path: null, created_by: null, created_at: '' },
+  { id: 'b3', warehouse_id: 'w1', box_number: 1009, qr_token: 't3', name: 'Archiwum', description: null, status: 'archived', location_id: null, max_items: null, width_cm: null, height_cm: null, depth_cm: null, photo_path: null, created_by: null, created_at: '', updated_at: new Date().toISOString(), },
 ];
 
 const items: Item[] = [
